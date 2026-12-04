@@ -23,10 +23,7 @@ let guitars = [
 
 // カードを表示する場所を取得
 let guitarList = document.querySelector("#guitarList");
-
-// ギターの数だけカードを作る
 guitars.forEach(function(guitar, index) {
-
   guitarList.innerHTML += `
     <div class="col-md-4 mb-4">
       <div class="card h-100">
