@@ -4,90 +4,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
   <title>Electric Guitar Guide</title>
-
   <!-- Bootstrap -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 
-  <!-- CSS -->
-  <link rel="stylesheet" href="css/guitar.css">
   <style>
-    
-/* 全体 */
-body {
-  color: #333333;
-  background-color: #ffffff;
-  font-family: sans-serif;
-}
-
-/* メインビジュアル */
-.main-visual {
-  background-color: #f5f5f5;
-  padding: 100px 0;
-}
-
-/* カード */
-.card {
-  border: none;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-}
-
-/* カードの画像 */
-.card-img-top {
-  width: 100%;
-  height: 220px;
-  object-fit: contain;
-}
-
-/* 初心者向けエリア */
-.beginner-section {
-  background-color: #f5f5f5;
-}
-
-/* マルチエフェクター */
-.multi-effect-box {
-  background-color: #ffffff;
-  border-radius: 10px;
-}
-/* カルーセルの画像 */
-#guitarCarousel img {
-  width: 100%;
-  height: 600px;
-  object-fit: cover;
-}
-
-/* 写真の上に表示する文字 */
-#guitarCarousel .carousel-caption {
-  top: 50%;
-  bottom: auto;
-  transform: translateY(-50%);
-  color: white;
-}
-
-/* 英語タイトル */
-#guitarCarousel h1 {
-  font-size: 48px;
-}
-
-/* 文字を読みやすくする影 */
-#guitarCarousel .carousel-caption h1,
-#guitarCarousel .carousel-caption p {
-  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
-}
-
+  /* 全体 */
+  body {
+    color: #333333;
+    background-color: #ffffff;
+    font-family: sans-serif;
+  }
+  /* メインビジュアル */
+  .main-visual {
+    background-color: #f5f5f5;
+    padding: 100px 0;
+  }
+  /* カード */
+  .card {
+    border: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  }
+  /* カードの画像 */
+  .card-img-top {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+  }
+  /* 初心者向けエリア */
+  .beginner-section {
+    background-color: #f5f5f5;
+  }
+  /* マルチエフェクター */
+  .multi-effect-box {
+    background-color: #ffffff;
+    border-radius: 10px;
+  }
+  /* カルーセルの画像 */
+  #guitarCarousel img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+  }
+  /* 写真の上に表示する文字 */
+  #guitarCarousel .carousel-caption {
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-50%);
+    color: white;
+  }
+  /* 英語タイトル */
+  #guitarCarousel h1 {
+    font-size: 48px;
+  }
+  /* 文字を読みやすくする影 */
+  #guitarCarousel .carousel-caption h1,
+  #guitarCarousel .carousel-caption p {
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+  }
   </style>
 </head>
 
 <body>
-
   <!-- ナビゲーション -->
   <nav class="navbar navbar-expand-lg bg-white border-bottom">
     <div class="container">
       <a class="navbar-brand fw-bold" href="guitar.html">
         GUITAR GUIDE
       </a>
-
       <div class="navbar-nav ms-auto">
         <a class="nav-link" href="#guitars">GUITAR</a>
         <a class="nav-link" href="#equipment">EQUIPMENT</a>
@@ -96,20 +80,15 @@ body {
     </div>
   </nav>
 
-
   <!-- メインビジュアル Bootstrap使用-->
 <div id="guitarCarousel"
      class="carousel slide carousel-fade"
      data-bs-ride="carousel"
      data-bs-interval="4000"
      data-bs-wrap="true">
-
   <div class="carousel-inner">
-
     <div class="carousel-item active">
-      <img src="image\hyoushi1.jpg"
-           class="d-block w-100"
-           alt="エレキギター">
+      <img src="image\hyoushi1.jpg"class="d-block w-100"alt="エレキギター">
       <div class="carousel-caption">
         <p>BEGINNER'S GUIDE</p>
         <h1 class="fw-bold">ELECTRIC GUITAR</h1>
@@ -118,9 +97,7 @@ body {
     </div>
 
     <div class="carousel-item">
-      <img src="image\hyoushi2.jpg"
-           class="d-block w-100"
-           alt="アンプ">
+      <img src="image\hyoushi2.jpg"class="d-block w-100"alt="アンプ">
       <div class="carousel-caption">
         <p>BEGINNER'S GUIDE</p>
         <h1 class="fw-bold">ELECTRIC GUITAR</h1>
@@ -129,15 +106,14 @@ body {
     </div>
 
     <div class="carousel-item">
-      <img src="image\hyoushi3.jpg"
-           class="d-block w-100"
-           alt="マルチエフェクター">
+      <img src="image\hyoushi3.jpg"class="d-block w-100"alt="マルチエフェクター">
       <div class="carousel-caption">
         <p>BEGINNER'S GUIDE</p>
         <h1 class="fw-bold">ELECTRIC GUITAR</h1>
         <p>初心者のためのエレキギター入門</p>
       </div>
     </div>
+
   <!-- 前へ戻るボタン -->
   <button class="carousel-control-prev"
           type="button"
@@ -152,37 +128,88 @@ body {
           data-bs-slide="next">
     <span class="carousel-control-next-icon"></span>
   </button>
-
 </div>
-
-
 
   <!-- ギターの種類 -->
   <section id="guitars" class="container py-5">
-
     <div class="text-center mb-5">
       <p class="text-secondary">GUITAR TYPES</p>
       <h2 class="fw-bold">ギターの種類</h2>
       <p>代表的な3種類のギターを紹介します。</p>
     </div>
-
     <!-- JavaScriptでカードを表示する場所 -->
     <div id="guitarList" class="row g-4"></div>
-
     <!-- 詳細表示エリア -->
     <div id="guitarDetail" class="mt-4"></div>
-
   </section>
 
 
   <!-- 機材 -->
   <section id="equipment" class="container py-5">
-
     <div class="text-center mb-5">
       <p class="text-secondary">EQUIPMENT</p>
       <h2 class="fw-bold">必要な機材</h2>
       <p>ギターを演奏するための機材を紹介します。</p>
     </div>
+<div class="container">
+
+  <!-- ① エレキギター本体 -->
+  <div class="row align-items-center mb-5">
+    <div class="col-md-4">
+      <img src="image\guitar.jpg" class="img-fluid rounded" alt="エレキギター">
+    </div>
+    <div class="col-md-8">
+      <h3>① エレキギター本体</h3>
+      <p>
+        実際に音を出すための楽器です。
+        ストラトやレスポールなど、さまざまな種類があります。
+      </p>
+    </div>
+  </div>
+
+  <!-- ② ピック -->
+  <div class="row align-items-center mb-5">
+    <div class="col-md-4">
+      <img src="image\pick.jpg" class="img-fluid rounded" alt="ピック">
+    </div>
+    <div class="col-md-8">
+      <h3>② ピック</h3>
+      <p>
+        ギターの弦を弾くために使う道具です。
+        形や厚さによって弾き心地が変わります。
+      </p>
+    </div>
+  </div>
+
+  <!-- ③ チューナー -->
+  <div class="row align-items-center mb-5">
+    <div class="col-md-4">
+      <img src="image\tuner.jpg" class="img-fluid rounded" alt="チューナー">
+    </div><nav>rrrrrrrrrr   </nav>
+    <div class="col-md-8">
+      <h3>③ チューナー</h3>
+      <p>
+        ギターの音程を合わせるための道具です。
+        演奏する前にチューニングを行います。
+      </p>
+    </div>
+  </div>
+
+  <!-- ④ アンプ＆シールド -->
+  <div class="row align-items-center mb-5">
+    <div class="col-md-4">
+      <img src="image\amp.jpg" class="img-fluid rounded" alt="アンプとシールド">
+    </div>
+    <div class="col-md-8">
+      <h3>④ アンプ＆シールド</h3>
+      <p>
+        アンプはギターの音を大きくする機材です。
+        シールドはギターとアンプを接続するケーブルです。
+      </p>
+    </div>
+  </div>
+
+</div>
 
     <!-- JavaScriptでカードを表示する場所 -->
     <div id="equipmentList" class="row g-4"></div>
